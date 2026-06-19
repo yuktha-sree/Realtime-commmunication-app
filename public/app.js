@@ -1,4 +1,4 @@
-const BASE_URL = "https://realtime-app.onrender.com";
+const BASE_URL = "https://realtime-commmunication-app.onrender.com";
 let isRegisterMode = false;
 let authToken = localStorage.getItem("rtc_token") || "";
 let currentUser = JSON.parse(localStorage.getItem("rtc_user") || "null");
@@ -334,7 +334,7 @@ async function startLocalMedia() {
 }
 
 function connectSocket() {
-  socket = io(BASE_URL, {
+socket = io("https://realtime-commmunication-app.onrender.com", {
   auth: {
     token: authToken
   }
